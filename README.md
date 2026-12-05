@@ -1,7 +1,3 @@
-# PROJECT TECHNICAL SPECIFICATION
-
-**Project Name:** Onion Routing Network Communication System
-
 ## Overview
 
 The project aims to implement a simplified Onion Routing system that enables secure client-server communication through multiple intermediary network nodes using layered encryption.
